@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0a0812;
+  --bg2: #110e1a;
+  --bg3: #1a1526;
+  --card: #1e1830;
+  --accent: #7c3aed;
+  --accent2: #9d5cf6;
+  --accent3: #c084fc;
+  --border: rgba(255,255,255,0.08);
+  --border2: rgba(255,255,255,0.14);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: white;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-accent hover:bg-accent2 text-white font-medium px-6 py-3 rounded-full transition-all duration-200 hover:-translate-y-0.5 shadow-[0_0_40px_rgba(124,58,237,0.35)] hover:shadow-[0_0_60px_rgba(124,58,237,0.5)];
+  }
+  .btn-ghost {
+    @apply border border-white/20 hover:bg-white/5 text-white font-medium px-6 py-3 rounded-full transition-all duration-200 hover:-translate-y-0.5;
+  }
+  .card {
+    @apply bg-card border border-white/8 rounded-2xl;
+  }
+  .section-tag {
+    @apply text-accent3 text-xs font-semibold tracking-widest uppercase mb-3;
+  }
+  .section-heading {
+    @apply font-head text-4xl md:text-5xl font-bold tracking-tight leading-tight mb-4;
+  }
+  .section-sub {
+    @apply text-white/55 text-lg leading-relaxed;
+  }
+  .input {
+    @apply w-full bg-bg3 border border-white/15 rounded-xl px-4 py-3 text-white placeholder-white/30 focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent/20 transition-all;
+  }
+}

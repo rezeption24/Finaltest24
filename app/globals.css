@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Bricolage+Grotesque:wght@400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0a0812;
+  --bg2: #110e1a;
+  --bg3: #1a1526;
+  --card: #1e1830;
+  --border: rgba(255,255,255,0.08);
+  --accent: #7c3aed;
+  --accent2: #9d5cf6;
+  --text: #f1eeff;
+  --muted: rgba(241,238,255,0.55);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+h1,h2,h3,h4 { font-family: 'Bricolage Grotesque', sans-serif; }
